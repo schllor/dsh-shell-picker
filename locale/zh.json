@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Shell 解释器",
+    "description": "为 Agent 的命令工具选择 shell 解释器。打开面板时会自动探测本机安装的 PowerShell 7、Windows PowerShell 5.1、Git Bash 等 shell，选中后对之后所有会话中执行的下一条命令生效。",
+    "detail": "docs/DETAIL.md"
+  }
+}

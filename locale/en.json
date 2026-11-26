@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Shell interpreter",
+    "description": "Choose which shell the Agent's command tool runs commands in. Opening the panel detects the installed PowerShell 7, Windows PowerShell 5.1, Git Bash, and other bash installations, then applies the choice to the next command in every session.",
+    "detail": "docs/DETAIL.md"
+  }
+}

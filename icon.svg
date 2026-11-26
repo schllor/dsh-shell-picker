@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Shell interpreter">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f6ef7"/>
+      <stop offset="1" stop-color="#2f49c9"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#g)"/>
+  <rect x="13" y="16" width="38" height="26" rx="5" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M20 24.5 25.5 29 20 33.5" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M29 33.5h9" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <rect x="17" y="48" width="30" height="3.5" rx="1.75" fill="#ffffff" opacity="0.85"/>
+  <path d="M44 41.5 48 45.5 44 49.5" fill="none" stroke="#b9c6ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

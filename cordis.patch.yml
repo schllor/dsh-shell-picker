@@ -1,0 +1,6 @@
+# The picker is an additive plugin row. It waits for the mounted Windows shell
+# executor and dispatches that live instance's argv, leaving the shipped
+# `pwsh-sandbox` row (and its Shell settings page) untouched.
+- insert:
+    - id: shell-picker
+      name: 'dsh-shell-picker'
